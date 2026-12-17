@@ -1,5 +1,7 @@
 # apk_analyzer — APK Static Analyzer
 
+**Offline Android APK static analysis — exported components, dangerous permissions, hardcoded secrets and cleartext traffic in one pass.**
+
 Offline, standard-library-only Python tool that triages an Android APK
 (an APK is just a ZIP archive) without executing anything and without
 any network access.
@@ -145,3 +147,11 @@ Risk flags (11):
 | `test_apk_analyzer.py` | `unittest` suite (manifest, AXML pools, secrets, CLI) |
 
 Only analyze APKs you own or are authorized to test.
+
+## Who is this for
+
+Mobile pentesters triaging APKs quickly and appsec engineers gating builds on manifest-level risk.
+
+**Keywords:** APK static analysis, Android manifest audit, exported components, dangerous permissions, hardcoded secrets, mobile app security, OWASP MASVS.
+
+Built by Priyanshu Kumar Thakur — https://gravion-ux.github.io/portfolio/
